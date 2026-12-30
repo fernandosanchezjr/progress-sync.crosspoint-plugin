@@ -1,0 +1,23 @@
+{
+  "title": "Progress Sync",
+  "description": "Uploads your reading progress by itself when the reader goes to sleep.",
+  "version": "1.0.0",
+  "config": { "file": "config.json" },
+  "events": {
+    "reader.session": {
+      "connect": true,
+      "request": {
+        "method": "PUT",
+        "url": "{cfg.server}/syncs/progress",
+        "headers": {
+          "x-auth-user": "{cfg.user}",
+          "x-auth-key": "{cfg.key}",
+          "Accept": "application/vnd.koreader.v1+json",
+          "Content-Type": "application/json"
+        },
+        "body": "{\"document\":\"{event.document}\",\"progress\":\"percentage-only\",\"percentage\":{event.end_progress_bp}e-4,\"device\":\"CrossPlay\",\"device_id\":\"crossplay-reader\"}"
+      },
+      "toast": "Progress synced"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+# Written on the reader; hold logins
+config.json
+token.json
+name.json
+events.jsonl
