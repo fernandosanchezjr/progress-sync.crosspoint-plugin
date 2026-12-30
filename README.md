@@ -2,6 +2,8 @@
 
 A plugin for e-readers running [CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader) or CrossPlay. The firmware syncs your reading progress only when you ask it to. With this plugin, your place is uploaded by itself when the reader goes to sleep after reading.
 
+**On CrossPoint 2.1.0 or newer you probably don't need this:** it has its own Sync On Sleep setting, off by default, in the reader's sync settings. Use one or the other. This plugin is for firmware without that setting, such as CrossPlay 1.16.8.
+
 It works with [CrossPoint Sync](https://github.com/crosspoint-reader/crosspoint-sync) and is written for the KOReader sync protocol, so other KOReader sync servers should work too.
 
 ## Install
