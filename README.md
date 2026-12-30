@@ -35,7 +35,8 @@ It works with [CrossPoint Sync](https://github.com/crosspoint-reader/crosspoint-
 - It needs 10 seconds of reading that turns pages forward, 20% battery, and the last Wi-Fi network the reader joined. Otherwise the upload waits for a later sleep.
 - Uploads carry CrossPlay's device name. On plain CrossPoint, change `device` to `CrossPoint` and `device_id` to `crosspoint-reader` in `device.json`, or the server sees two devices. An update puts the CrossPlay names back.
 - Tested on a Seeed reTerminal Sticky with CrossPlay and CrossPoint Sync. Not tested on plain CrossPoint.
-- The login is stored on the SD card, the password as an MD5 hash that works like the password on sync servers.
+- Use a sync password you don't use anywhere else. An MD5 hash of it is stored on the SD card, and that hash can open your sync account. Anyone with the card can read it, and so can anyone on the same Wi-Fi while File Transfer is open.
+- Use HTTPS outside your home network.
 
 ## Releasing a new version
 
