@@ -44,6 +44,10 @@ It works with [CrossPoint Sync](https://github.com/crosspoint-reader/crosspoint-
 
 Change the version in `manifest.json`, `device.json` and `catalog.json` (also in its `base` address), commit, and push a matching tag such as `v1.2.3`. The catalog installs from the tag, so it must exist.
 
+## Support
+
+If this is useful to you, you can [buy me a coffee](https://buymeacoffee.com/fernandosanchezjr).
+
 ## License
 
 [MIT](LICENSE)
