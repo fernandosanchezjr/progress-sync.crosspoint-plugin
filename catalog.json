@@ -6,9 +6,9 @@
       "title": "Progress Sync",
       "description": "Uploads your reading progress by itself when the reader goes to sleep.",
       "author": "fernandosanchezjr",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "repository": "fernandosanchezjr/progress-sync.crosspoint-plugin",
-      "base": "https://raw.githubusercontent.com/fernandosanchezjr/progress-sync.crosspoint-plugin/v1.0.0/progress-sync.crosspoint-plugin/",
+      "base": "https://raw.githubusercontent.com/fernandosanchezjr/progress-sync.crosspoint-plugin/v1.0.1/progress-sync.crosspoint-plugin/",
       "files": [
         "manifest.json",
         "device.json",
